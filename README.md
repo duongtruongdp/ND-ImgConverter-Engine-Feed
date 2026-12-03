@@ -1,11 +1,15 @@
 # ND Image Converter Engine Feed
 
-This public repository hosts **staging-only** Media Engine update metadata and
-immutable, non-sensitive release assets for ND Image Converter.
+This public repository hosts signed **staging and production** Media Engine
+metadata plus immutable, non-sensitive release assets for ND Image Converter.
 
-It is not a production update channel. The staging manifest is available at:
+The production manifest is available at:
 
-`https://github.com/duongtruongdp/ND-ImgConverter-Engine-Feed/raw/refs/heads/main/manifests/staging/manifest.json`
+`https://raw.githubusercontent.com/duongtruongdp/ND-ImgConverter-Engine-Feed/refs/heads/main/manifests/production/manifest.json`
+
+The staging manifest is available at:
+
+`https://raw.githubusercontent.com/duongtruongdp/ND-ImgConverter-Engine-Feed/refs/heads/main/manifests/staging/manifest.json`
 
 The application retrieves engine artifacts anonymously from immutable GitHub
 Release URLs. No GitHub login or token is required. Private signing material
@@ -14,11 +18,15 @@ and publisher controls remain in
 
 ## Release rules
 
-- Every release tag is immutable and identifies one reviewed staging set.
+- Every release tag is immutable and identifies one reviewed engine set.
 - Artifacts are uploaded and publicly verified before the manifest is updated.
-- The manifest is signed with the staging Ed25519 identity and published last.
+- The manifest is signed with the channel-specific Ed25519 identity and
+  published last. Production and staging keys are not interchangeable.
 - Manifest revisions are monotonic and expire after the documented validity window.
-- Production keys, production manifests and application releases are never published here.
+- Production manifests use the approved 30-day validity policy and should be
+  renewed 7 days before expiry. Staging retains its separate 7-day policy.
+- This repository never contains private keys, passphrases or publisher
+  credentials. It is not the application release repository.
 
-See `docs/staging-feed.md`, `docs/integrity-verification.md` and
+See `docs/production-feed.md`, `docs/staging-feed.md`, `docs/integrity-verification.md` and
 `docs/third-party-notices.md`.

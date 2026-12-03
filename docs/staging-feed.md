@@ -15,5 +15,8 @@ The publisher verifies the final manifest from outside the publishing workflow
 and checks that its revision is visible after publication. A new revision is
 used for each manifest change.
 
-This feed is for a staging-enabled test client only. The public v0.9.1 client
-does not trust the staging key and is intentionally unchanged.
+This feed is for an explicitly staging-enabled test client only. The staging
+Ed25519 identity is separate from production and must never be accepted by a
+production build. Staging keeps a 7-day validity default for rapid testing.
+Production operation is documented separately in `production-feed.md` and
+uses the production endpoint and production key.
