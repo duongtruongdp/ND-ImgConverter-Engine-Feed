@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
   "channel": "production",
-  "manifestRevision": 2,
-  "publishedAt": 1796284504,
-  "expiresAt": 1796889304,
-  "generatedAt": "2026-12-03T07:55:04.000Z",
+  "manifestRevision": 3,
+  "publishedAt": 1796286821,
+  "expiresAt": 1798878821,
+  "generatedAt": "2026-12-03T08:33:41.000Z",
   "publisher": "ND Image Converter production release team",
   "signature": {
     "algorithm": "ed25519",
     "keyId": "nd-media-production-1",
-    "value": "QjivckaAU7F4WOhqDvA1jNQ73/CjkddlsLS3LgryyZZ/iidKIj91PadZwBEwJZ4c9RdS88XHTI0SPziZWjxNBg=="
+    "value": "3YvMiaeHLzkTBsSJWNyemfLoYsVU6ho4mw0cZfnCn6H652d/Lqkpd/DcKIAUcN4GzIshH5aWMWuxW4cnU7L3BQ=="
   },
   "assets": [
     {
